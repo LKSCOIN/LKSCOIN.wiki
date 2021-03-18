@@ -40,6 +40,6 @@ be redeemed
 
 The process obviously also works in reverse, therefore Alice that obtained LKSCOIN (ERC20) can claim LKSCOIN anytime.
 
-* Alice​ sends back the LKSCOIN (DASH Based) to the PEG Smart Contract
+* Alice​ sends back the LKSCOIN (DASH Based) to the **PEG Smart Contract**
 * The **P​EG Smart Contract**​ destroys the LKSCOIN (ERC20) amount permanently
 removing them from the circulating supply and sends the LKSCOIN to ​Alice.​
