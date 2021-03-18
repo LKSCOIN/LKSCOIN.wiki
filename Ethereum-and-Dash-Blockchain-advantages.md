@@ -35,9 +35,11 @@ The pegging process is described as follows:
 bya **PEG SmartContract** ​providing her ETH Address
 * The **PEG Smart Contract**​ locks down the LKSCOIN (DASH Based) until they will
 be redeemed
-● The P​ EG Smart Contract​ mints LKSCOIN (ERC20) in 1:1 ratio
-● The P​ EG Smart Contract​ sends LKSCOIN (ERC20) to the user who previously provided his ETH address
+* The **P​EG Smart Contract**​ mints LKSCOIN (ERC20) in 1:1 ratio
+* The **P​EG Smart Contract**​ sends LKSCOIN (ERC20) to the user who previously provided his ETH address
+
 The process obviously also works in reverse, therefore Alice that obtained LKSCOIN (ERC20) can claim LKSCOIN anytime.
-● Alice​ sends back the LKSCOIN (DASH Based) to the PEG Smart Contract
-● The P​ EG Smart Contract​ destroys the LKSCOIN (ERC20) amount permanently
+
+* Alice​ sends back the LKSCOIN (DASH Based) to the PEG Smart Contract
+* The **P​EG Smart Contract**​ destroys the LKSCOIN (ERC20) amount permanently
 removing them from the circulating supply and sends the LKSCOIN to ​Alice.​
