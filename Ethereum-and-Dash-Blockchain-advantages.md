@@ -43,3 +43,17 @@ The process obviously also works in reverse, therefore Alice that obtained LKSCO
 * Alice​ sends back the LKSCOIN (DASH Based) to the **PEG Smart Contract**
 * The **P​EG Smart Contract**​ destroys the LKSCOIN (ERC20) amount permanently
 removing them from the circulating supply and sends the LKSCOIN to ​Alice.​
+
+# NFT as Copyright Token
+
+As underlined several times one of the main objectives of the LKS Foundation remains to solve one of the most important problems related to digital content: c​opyright​.
+
+In relation to this, blockchain is the technology that best fits in creating a tool that allows you to achieve the goal thanks to a special category of tokens, the NFT Tokens or ERC-721.
+
+NFT tokens are unique assets that can be stored in cryptocurrency wallets. It’s possible to buy, sell, exchange them as normal tokens but they have special properties: in fact ERC-721 tokens have more detailed attributes than ERC-20, which make a special asset, in addition to its name, balance, total supply and symbol. ​**It is possible, among other things, to store property metadata. Once validated, the information adds value to the token, ensuring the origin of the activity. The ability to trace the origin of the goods can be very valuable in the case of art and collectibles.**
+
+**One of the many use cases of NFT is its application on digital property rights**. For example, it is possible to create a digital copy of a unique identity on the blockchain network. NFTs can be created to represent an original, unique piece of art to protect unauthorized distribution and protect the art from fraud.
+
+In order to realize the plan of creating non-fungible tokens, we entered into a strategic partnership with Eidoo, meaning it is now possible for us to give life to a copyright market and to many other initiatives. ​**Any of these opportunities will be based and inextricably linked on the LKSCOIN that will remain the heart of the whole process.**
+
+This sets an unprecedented opportunity for LKSCOIN Holders.
