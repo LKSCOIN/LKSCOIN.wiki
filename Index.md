@@ -1,1 +1,1 @@
-[LKSCOIN cryptocurrency](https://github.com/LKSCOIN/LKSCOIN/wiki/LKSCOIN)
+[LKSCOIN project](https://github.com/LKSCOIN/LKSCOIN/wiki/LKSCOIN)
